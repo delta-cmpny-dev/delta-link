@@ -50,32 +50,6 @@ h2{font-family:Shippori,serif;font-size:29px;font-weight:500;line-height:1.5;let
 .service-list li{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--rule);min-height:62px;padding:12px 0}
 .service-no{font-family:Outfit,sans-serif;font-size:11px;letter-spacing:.06em;line-height:26px;text-align:center;width:26px;flex:0 0 26px;background:var(--navy);color:var(--teal)}
 .service-name{font-size:14px;line-height:1.5;overflow-wrap:anywhere}
-/* 自社開発のアプリ・ツール（2026-12-21 本人「枠を作って、いちばん上に」）。お客様の実績（線の区切り）と分かれるよう、1つずつ枠のカードにする。 */
-.product-list{display:grid;gap:16px}
-.product{border:1px solid var(--rule);border-top:3px solid var(--navy);padding:24px 18px 20px;background:#fff;min-width:0}
-.product-top{display:grid;grid-template-columns:56px minmax(0,1fr);gap:8px 16px;align-items:start}
-.product-icon{width:56px;height:56px;border-radius:50%;object-fit:cover;box-sizing:border-box;border:1px solid var(--rule);background:#fff}
-.product-name{font-size:19px;font-weight:700;line-height:1.55;overflow-wrap:anywhere}
-.product-about{text-wrap:pretty;font-size:14px;line-height:1.8;margin-top:4px}
-.product-status{display:inline-flex;align-items:center;gap:7px;font-size:12px;line-height:1.6;letter-spacing:.06em;padding:3px 9px;background:var(--navy);color:#fff;grid-column:2;justify-self:start;white-space:nowrap}
-.product-status::before{content:"";width:5px;height:5px;background:var(--teal);flex:none}
-.product-text{text-wrap:pretty;font-size:14px;line-height:1.9;margin-top:18px}
-.product-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
-.product-tags li{font-size:13px;line-height:1.6;padding:3px 9px;background:#eef2f4;max-width:100%}
-.product-price{margin-top:16px;padding:12px 14px 13px;background:#f5f7f8;border-left:3px solid var(--teal)}
-.price-main{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px}
-.price-unit{font-size:13px;font-weight:700;line-height:1.5}
-/* 金額は読みやすい太いゴシックの数字（記憶 tool-lp-screens-not-text）。Outfit は WebKit で太さが効かず細く出た。 */
-.price-num{font-family:Zen,sans-serif;font-size:30px;font-weight:700;line-height:1.1;letter-spacing:.01em}
-.price-yen{font-size:15px;font-weight:700;line-height:1.5}
-.price-terms{display:flex;flex-wrap:wrap;gap:2px 16px;margin-top:6px}
-.price-terms li{position:relative;padding-left:13px;font-size:14px;font-weight:700;line-height:1.7}
-.price-terms li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;background:var(--teal)}
-.product-links{display:grid;gap:10px;margin-top:18px}
-.product-link{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;padding:11px 16px;background:var(--navy);color:#fff;text-decoration:none;font-size:15px;font-weight:700;line-height:1.5}
-.product-link .arrow{width:16px;height:16px;flex:none}
-.product-link:hover{background:#1d3a52}
-.product-link:hover .arrow{transform:translateX(2px)}
 .works{padding-bottom:72px}
 .work-list{border-top:1px solid var(--navy)}
 /* 会社の境目は紺の線（全幅）、項目の境目は灰色の短い線（説明の頭から）。2026-11-17 本人「区切りわからなくない？」 */
@@ -160,9 +134,6 @@ h2{font-family:Shippori,serif;font-size:29px;font-weight:500;line-height:1.5;let
   .section{display:grid;grid-template-columns:190px minmax(0,1fr);gap:40px;padding-top:88px}
   .section-heading{margin:0}h2{font-size:32px}
   .service-list{column-gap:28px}.service-list li{gap:12px;min-height:79px}.service-name{font-size:15px}
-  .products h2{font-size:24px}
-  .product{padding:28px 26px 24px}
-  .product-name{font-size:21px}
   .works{padding-bottom:100px}
   .work{padding:48px 0 44px}
   .work-top{grid-template-columns:56px minmax(0,1fr);gap:20px}
@@ -179,4 +150,4 @@ h2{font-family:Shippori,serif;font-size:29px;font-weight:500;line-height:1.5;let
   .footer{padding-bottom:30px}.footer-inner{flex-direction:row;justify-content:space-between;align-items:center;padding-top:22px}
   .mobile-contact{display:none}
 }
-@media(min-width:1100px){.product-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.product{display:flex;flex-direction:column}.product-links{margin-top:auto;padding-top:18px}.products h2{font-size:26px}.service-list{column-gap:44px}.service-name{font-size:17px}.section{grid-template-columns:220px minmax(0,1fr);gap:64px}.work-top{grid-template-columns:56px minmax(0,1fr) auto}.work-status{margin-top:4px;grid-column:auto}.catch{font-size:44px}.contact-message span{display:inline}}
+@media(min-width:1100px){.service-list{column-gap:44px}.service-name{font-size:17px}.section{grid-template-columns:220px minmax(0,1fr);gap:64px}.work-top{grid-template-columns:56px minmax(0,1fr) auto}.work-status{margin-top:4px;grid-column:auto}.catch{font-size:44px}.contact-message span{display:inline}}
